@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=53F7A3&width=435&lines=Systems+%26+Systems+Tools+Engineer;Creator+of+L%2B%2B+Programming+Language;Creator+of+Netpreter+Framework;Networking+%26+OS+Architecture+Expert&v=1" alt="Typing SVG" />
+    <img src="https://demolab.com" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,15 +14,15 @@
 
 ## 👨‍💻 About Me
 
-I am a Systems & Systems Tools Engineer with a deep passion for networking, OS architecture, and low-level programming. I actively explore the intersection of high performance and elegant design.
+I am a Systems & Security Tools Engineer specializing in low-level programming, network auditing, and OS architecture. I focus on building fast, zero-bloat native software that pairs high performance with clean, deliberate design.
 
 - 🔭 **Currently building:**
-<br>1- **L++**, a custom systems programming language leveraging LLVM with an assisted memory ownership model and compile-time CSS visual styling.
-<br>2- **Bluepreter**, A successor to Netpreter, A bluetooth auditing framework written mainly in C, featuring a unified CLI and a web-based UI.
-<br>3- **Aerocord**, Custom made discord client made for very low resources usage and it captures the aesthetics of old MSN.
-- ⚡ **Developing:** **Netpreter v3.0**, a zero-dependency network auditing and scanning framework with SQLite database persistence and a local browser dashboard.
-- 🐧 **Tinkering:** Actively exploring different OS distributions and studying them, flashing custom OS firmware for various devices such as mobile devices. 
-- 🎨 **Aesthetics:** I am a big fan of the Frutiger Aero and nightcore design aesthetic and integrate custom UI concepts using Photoshop.
+<!--  - **[SysSweeper](https://github.com)** — A fast, modular C++26 deep-cleaning utility for Linux with hybrid CLI and GUI modes. -->
+  - **[Bluepreter](https://github.com/mohamedtechturf/Bluepreter)** — A Bluetooth security auditing framework written in C, featuring a unified CLI and local web interface.
+  - **Aerocord** — A lightweight, resource-efficient Discord client crafted with classic MSN and Frutiger Aero aesthetics.
+- ⚡ **Developing:** **[Netpreter v3.0](https://github.com/mohamedtechturf/Netpreter)** — A zero-dependency network auditing and reconnaissance framework with SQLite persistence and a local browser dashboard.
+- 🐧 **OS & Firmware:** Exploring Linux kernel internals, testing multi-distro architectures, and flashing custom firmware on mobile hardware.
+- 🎨 **Design Philosophy:** Blending Frutiger Aero nostalgia with modern, minimalist UI engineering.
 
 ---
 
@@ -31,7 +31,6 @@ I am a Systems & Systems Tools Engineer with a deep passion for networking, OS a
 ### Languages
 [![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)](#)
 [![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
-[![L++](https://custom-icon-badges.demolab.com/badge/L++-00824c?style=flat&logo=lpp)](#)
 [![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white)](#)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
 [![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)](#)
@@ -54,19 +53,10 @@ I am a Systems & Systems Tools Engineer with a deep passion for networking, OS a
 
 ## 🚀 Featured Projects
 
-* **[L++ Programming Language](https://github.com/mohamedtechturf/lpp)**: A compiled systems language in development, designed for high performance and assisted memory management.
-* **[Netpreter](https://github.com/mohamedtechturf/Netpreter)**: A network auditing framework written mainly in C, featuring a unified CLI and a web-based UI.
-* **[Bluepreter](https://github.com/mohamedtechturf/Bluepreter)**: The successor to Netpreter, A bluetooth auditing framework written mainly in C, featuring a unified CLI and a web-based UI.
+<!-- * **[SysSweeper](https://github.com)**: Modular C++26 system deep-cleaner for Linux—reclaim space from package caches, Btrfs snapshots, systemd logs, and orphaned gaming files via CLI or GUI. -->
+* **[Netpreter](https://github.com/mohamedtechturf/Netpreter)**: Zero-dependency network auditing and scanning framework written in C, featuring a unified CLI, SQLite storage, and a local web dashboard.
+* **[Bluepreter](https://github.com/mohamedtechturf/Bluepreter)**: Bluetooth auditing and reconnaissance framework built in C, combining low-level hardware inspection with a unified CLI and web UI.
 
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedtechturf&show_icons=true&theme=radical&cache_seconds=1800" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedtechturf&layout=compact&theme=radical&cache_seconds=1800" alt="Top Languages" />
-</p>
 
 ---
 
@@ -89,3 +79,6 @@ I am a Systems & Systems Tools Engineer with a deep passion for networking, OS a
 [![TikTok](https://img.shields.io/badge/TikTok-black?logo=tiktok&logoColor=white)](#)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@mohamedtechturf)
 [![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](#)
+
+
+<!-- [![L++](https://custom-icon-badges.demolab.com/badge/L++-00824c?style=flat&logo=lpp)](#) -->
