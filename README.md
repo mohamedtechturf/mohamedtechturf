@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+ <a href="https://git.io/typing-svg">
+ <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=1000&color=53F7A3&width=435&lines=Systems+%26+Systems+Tools+Engineer;Creator+of+L%2B%2B+Programming+Language;Creator+of+Netpreter+Framework;Networking+%26+OS+Architecture+Expert&v=1" alt="Typing SVG" />
+ </a>
 </p>
 
 ---
