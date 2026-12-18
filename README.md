@@ -24,7 +24,6 @@ I am a Systems & Security Tools Engineer specializing in low-level programming, 
 - 🐧 **OS & Firmware:** Exploring Linux kernel internals, testing multi-distro architectures, and flashing custom firmware on mobile hardware.
 - 🎨 **Design Philosophy:** Blending Frutiger Aero nostalgia with modern, minimalist UI engineering.
 
----
 
 ## 🛠️ Tech Stack
 
@@ -49,16 +48,12 @@ I am a Systems & Security Tools Engineer specializing in low-level programming, 
 [![Arduino](https://img.shields.io/badge/Arduino-008184.svg?logo=arduino)](#)
 [![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-cd2355.svg?logo=raspberrypi)](#)
 
----
-
 ## 🚀 Featured Projects
 
 <!-- * **[SysSweeper](https://github.com)**: Modular C++26 system deep-cleaner for Linux—reclaim space from package caches, Btrfs snapshots, systemd logs, and orphaned gaming files via CLI or GUI. -->
 * **[Netpreter](https://github.com/mohamedtechturf/Netpreter)**: Zero-dependency network auditing and scanning framework written in C, featuring a unified CLI, SQLite storage, and a local web dashboard.
 * **[Bluepreter](https://github.com/mohamedtechturf/Bluepreter)**: Bluetooth auditing and reconnaissance framework built in C, combining low-level hardware inspection with a unified CLI and web UI.
 
-
----
 
 ## Education
 [![edX](https://img.shields.io/badge/edX-02262B?logo=edx&logoColor=fff)](#)
@@ -69,6 +64,10 @@ I am a Systems & Security Tools Engineer specializing in low-level programming, 
 [![Microsoft](https://custom-icon-badges.demolab.com/badge/Microsoft-00a1f1?style=flat&logo=ms)](#)
 [![Huawei](https://custom-icon-badges.demolab.com/badge/Huawei-c50101?style=flat&logo=huawei)](#)
 <!-- [![Oracle](https://custom-icon-badges.demolab.com/badge/Oracle-C74634?logo=oracle&logoColor=white)](#) --> 
+
+## 📊 Stats
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=mohamedtechturf&langs_count=5&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=mohamedtechturf&langs_count=5&theme=transparent)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mohamedtechturf&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=mohamedtechturf&show_icons=true&include_all_commits=true&theme=transparent)
 
 
 ## 📫 Let's Connect
